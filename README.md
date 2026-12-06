@@ -16,7 +16,7 @@
 - 🏰 **Red teaming and Active Directory attacks:** certified **CRTO · CRTE · CRTP · eCPPT**
 - 🐞 **Bug bounty hunter.** I've reported valid vulnerabilities to **Apple**, **Meta**, **Dell**, **Sony** and the **U.S. Department of Defense**
 - 🤖 Building tools for **AI / LLM security**: how chatbots and AI agents can be manipulated, and how to test them
-- 💬 Ask me about **offensive security, red teaming, and prompt injection**
+- 💬 Ask me about **offensive security and red teaming**
 
 ---
 
